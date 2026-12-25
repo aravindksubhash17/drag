@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#070d1c">
+<title>Midnight Shift · Quarter Mile Drag</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='7' fill='%23070d1c'/%3E%3Cpath fill='%23c1ff22' d='M10 8h7L9 32H2zm10 0h7l-8 24h-7zm10 0h7l-8 24h-7z'/%3E%3C/svg%3E">
+<style>/*CSS*/</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-gear" viewBox="0 0 24 24"><path d="M10 2h4l.7 2.6 2.6 1.5 2.6-.7 2 3.5-1.9 1.9v2.6l1.9 1.9-2 3.5-2.6-.8-2.6 1.5L14 22h-4l-.7-2.5L6.7 18l-2.6.8-2-3.5L4 13.4v-2.6L2.1 8.9l2-3.5 2.6.7 2.6-1.5Z"/><circle cx="12" cy="12" r="3.4"/></symbol>
+<symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.8"/><path d="M2 20v-1a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v1M16 4a4 4 0 0 1 0 8m2 2c3 1 4 3 4 6"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 4V3H4a1 1 0 0 0-1 1v11h1"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V4m0 0c5-5 11 5 17 0v11c-6 5-12-5-17 0"/><path fill="currentColor" stroke="none" d="M5 4q2-1 5 0v5q-3-1-5 0zm5 5 6 2v5l-6-2zm6-3q2 1 5-1v5q-3 2-5 1z"/></symbol>
+<symbol id="i-car" viewBox="0 0 24 24"><path d="M2 11.5 4 10l1.9-5h12.2l1.9 5 2 1.5V19h-3.2v-2H5.2v2H2zM4 10h16M5 13.5h2m10 0h2"/></symbol>
+<symbol id="i-garage" viewBox="0 0 24 24"><path d="M2 20V8l10-5 10 5v12M6 20V10h12v10M6 14h12M6 18h12"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 3h12v5c0 9-12 9-12 0zm0 2H2q0 7 6 7m10-7h4q0 7-6 7m-4 3v5m-5 1h10"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5 2.3c-1.1.9-2 1-2 2.3m0 3.2v.2"/></symbol>
+<symbol id="i-volume" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+<symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6"/></symbol>
+<symbol id="i-full" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
+<symbol id="i-exit" viewBox="0 0 24 24"><path d="M4 9h5V4m11 5h-5V4M4 15h5v5m11-5h-5v5"/></symbol>
+<symbol id="i-place" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="i-go" viewBox="0 0 28 24"><path fill="currentColor" stroke="none" d="M0 2h7l8 10-8 10H0l8-10zm11 0h7l8 10-8 10h-7l8-10z"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><path stroke-width="2.5" d="m15 5-7 7 7 7"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path stroke-width="2.5" d="m9 5 7 7-7 7"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14M16 5v14"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M3 12.5 9 18 21 5"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+</svg>
+<main id="main">
+<section id="lobby" aria-label="Main menu">
+<div id="art"><canvas id="poster"></canvas><div hidden><img alt="" id="cover3" src="@red@">
+<img alt="" id="cover0" draggable="false" src="@blue@">
+<img alt="" id="cover1" draggable="false" src="@white@" hidden>
+<img alt="" id="cover2" draggable="false" src="@orange@" hidden>
+</div>
+</div><header>
+<div class="brand" aria-label="Midnight Shift">
+<svg viewBox="0 0 100 40" fill="currentColor"><g transform="translate(14 2) skewX(-20)"><path d="M0 36V0h15l8 17 8-17h15v36H34V16l-9 20h-5L11 16v20Z"/><path d="M49 36V26h23v-4H55l-6-6V6l6-6h29v10H61v4h17l6 6v10l-6 6Z"/></g></svg>
+</div>
+<nav aria-label="Game">
+<button class="active" data-action="events"><i data-i="flag"></i>Events</button>
+<button data-action="garage"><i data-i="garage"></i>Garage</button>
+<button data-action="records"><i data-i="trophy"></i>Records</button>
+</nav>
+<div class="tools"><button id="cash" data-action="garage" aria-label="Garage credits"></button>
+<button class="help" data-action="help" aria-label="How to play"><i data-i="help"></i><span>How to play</span></button>
+<span class="rule"></span>
+<button class="icon sound" data-action="sound" title="Toggle sound" aria-label="Toggle sound"></button>
+<button class="icon" data-action="settings" aria-label="Settings"><i data-i="gear"></i></button>
+<button class="icon full" data-action="full" title="Fullscreen" aria-label="Fullscreen"><i data-i="full"></i></button>
+</div>
+</header>
+<div class="hero">
+<div class="kicker"><svg viewBox="0 0 40 18" fill="currentColor"><path transform="translate(5) skewX(-16)" d="M0 0h6v6H0zm12 0h6v6h-6zm12 0h6v6h-6zM6 6h6v6H6zm12 0h6v6h-6zm12 0h6v6h-6zM0 12h6v6H0zm12 0h6v6h-6zm12 0h6v6h-6z"/></svg>Quarter mile drag</div>
+<h1 aria-label="Midnight Shift">
+<svg viewBox="0 0 610 200" role="img" aria-label="Midnight Shift">
+<g transform="translate(54 2) skewX(-15)" fill="#f8faff" fill-rule="evenodd">
+<path d="M0 85V0h29l16 37L61 0h29v85H65V38L48 79h-8L24 38v47Z"/>
+<path d="M96 0h26v85H96zM128 0h61l15 15v55l-15 15h-61zm26 22v41h20l4-4V26l-4-4z"/>
+<path d="M210 85V0h26l27 41V0h24v85h-25l-28-42v42ZM293 0h26v85h-26z"/>
+<path d="M401 28h-26v-4l-3-3h-18l-3 3v37l3 3h21V53h-14V36h40v49h-62l-14-14V14l14-14h48l14 14z"/>
+<path d="M407 0h26v31h24V0h26v85h-26V53h-24v32h-26zM488 0h68v23h-21v62h-26V23h-21z"/>
+<g transform="translate(0 93)" fill="currentColor">
+<path d="M0 103V77h59v-9L13 58 1 46V16L17 0h72v26H32v9l46 10 12 12v30l-16 16z"/>
+<path d="M97 0h32v38h29V0h32v103h-32V65h-29v38H97zM198 0h32v103h-32zM238 0h81v27h-49v14h43v25h-43v37h-32zM325 0h86v28h-27v75h-32V28h-27z"/>
+<path d="M423 0h34l-21 103h-34zm47 0h29l-21 103h-29zm42 0h23l-21 103h-23z"/>
+</g>
+</g></svg>
+</h1>
+<div class="launches">
+<button class="primary start" data-action="start"><span>Start race</span><i data-i="go"></i></button>
+<button class="friend" data-action="friends"><i data-i="team"></i>Race a friend</button>
+</div>
+<button class="objective" data-action="events"><span id="modeText"></span><span id="goalText"></span></button>
+</div>
+<footer>
+<button class="track" data-action="tracks"><i data-i="place"></i><div><small>Track</small><div class="value" id="trackname"></div></div></button>
+<div class="difficulty">
+<button data-action="level" id="level" aria-haspopup="true" aria-expanded="false">
+<div id="bars"><b></b><b></b><b></b></div><div><small id="rivalLabel">Difficulty</small><div class="value"><span id="levelname"></span><i data-i="down"></i></div></div>
+</button>
+<div id="options" hidden></div>
+</div>
+<div class="switcher">
+<button class="arrow" data-action="prev" aria-label="Previous car"><i data-i="left"></i></button>
+<button id="carInfo" data-action="garage" aria-label="Open garage"><span class="value" id="carName"></span><small id="specs"></small></button>
+<button class="arrow" data-action="next" aria-label="Next car"><i data-i="right"></i></button>
+</div>
+</footer>
+</section>
+<section id="run" hidden aria-label="Drag race">
+<canvas id="world"></canvas>
+<div id="network" hidden role="status"></div>
+<div class="raceTop">
+<div class="time"><small id="raceTrack">Tokyo Bay</small><strong id="clock">0.000</strong><span> S</span></div>
+<div id="progress">
+<div class="lane"><small>You</small><div><b id="youBar"></b></div></div>
+<div class="lane"><small id="oppName">Rival</small><div><b id="oppBar"></b></div></div>
+<div class="endmark"></div>
+</div>
+<div class="raceTools"><button id="skip" data-action="skip" hidden>Skip guide</button><button class="icon sound" data-action="sound" aria-label="Toggle sound"></button><button class="icon" data-action="pause" aria-label="Pause" title="Pause (Esc)"><i data-i="pause"></i></button></div>
+</div>
+<div id="signal" aria-live="polite"><div class="lights"><b></b><b></b><b></b></div><strong id="callout"></strong><span id="hint"></span></div>
+<div class="dash">
+<div class="telemetry">
+<div class="speed"><strong id="speed">0</strong><small>km/h</small></div>
+<div class="gear"><small>Gear</small><strong id="gear">N</strong></div>
+<div class="tach"><div class="rpmLabels"><span><b id="rpm">0</b> RPM</span><span id="target">Shift in green</span></div>
+<div class="meter"><div class="meterBase"></div><div class="meterFill"></div><div class="meterZone"></div><div class="meterTick"></div></div>
+</div>
+</div>
+<button id="action" class="primary" data-action="gas" aria-label="Launch or shift"><span>Launch</span><kbd>Space</kbd></button>
+</div>
+</section>
+</main>
+<dialog id="dialog" aria-labelledby="dialogTitle"><div id="panel"></div></dialog>
+<img id="sprites" src="@cars@" hidden alt=""><img id="sky" src="@sky@" alt="" hidden>
+<img src="@dubai@" id="sky1" hidden alt=""><img src="@alpine@" id="sky2" hidden alt=""><img src="@rain@" id="sky3" hidden alt="">
+<script>
+const audioData=['@engine@','@shift@','@rei@','@veloce@','@cinder@','@turbo@'];
+/*PHYSICS*/
+/*ROAD*/
+/*GAME*/
+/*BUILD*/
+/*MODES*/
+/*DUEL*/
+</script>
+<!-- Original art created using the built-in Imagegen tool. The generation prompts follow.
+@prompts@
+-->
+</body>
+</html>
